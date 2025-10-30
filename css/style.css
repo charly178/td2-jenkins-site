@@ -1,0 +1,4 @@
+body { font-family: system-ui, sans-serif; margin: 2rem; }
+h1 { margin: 0 0 1rem; }
+main { padding: 1rem; border: 1px solid #ddd; border-radius: 8px; }
+footer { margin-top: 2rem; color: #666; }
